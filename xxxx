@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa à Venda - Residencial Monte Verde</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        .property-details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .property-details div {
+            width: 48%;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #27ae60;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Casa à Venda - Residencial Monte Verde, Indaiatuba</h1>
+</header>
+
+<div class="container">
+    <h2>Detalhes do Imóvel</h2>
+    <div class="property-details">
+        <div>
+            <h3>Características</h3>
+            <ul>
+                <li><strong>Preço:</strong> R$ 371.000</li>
+                <li><strong>Quartos:</strong> 2</li>
+                <li><strong>Vagas de Garagem:</strong> 1</li>
+                <li><strong>Área Construída:</strong> 70 m²</li>
+                <li><strong>Área Total:</strong> 125 m²</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Localização</h3>
+            <p>Residencial Monte Verde, Indaiatuba - SP</p>
+            <p>Próximo a escolas, supermercados e com fácil acesso às principais vias da cidade.</p>
+        </div>
+    </div>
+
+    <h3>Imagens do Imóvel</h3>
+    <img src="https://www.rdaimoveis.com.br/imagens/imoveis/71326998/1.jpg" alt="Fachada da Casa" style="width: 100%; max-width: 600px; margin-bottom: 10px;">
+    <img src="https://www.rdaimoveis.com.br/imagens/imoveis/71326998/2.jpg" alt="Sala de Estar" style="width: 100%; max-width: 600px; margin-bottom: 10px;">
+    <img src="https://www.rdaimoveis.com.br/imagens/imoveis/71326998/3.jpg" alt="Cozinha" style="width: 100%; max-width: 600px; margin-bottom: 10px;">
+
+    <a href="https://api.whatsapp.com/send?phone=5511999999999&text=Olá, estou interessado na casa à venda no Residencial Monte Verde." class="cta-button" target="_blank">
+        Entrar em Contato pelo WhatsApp
+    </a>
+</div>
+
+<footer>
+    <p>&copy; 2025 Aline Imóveis | Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
